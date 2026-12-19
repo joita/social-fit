@@ -1,0 +1,7 @@
+{
+  "name": "social_network_fit",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "vue-vite"
+}
